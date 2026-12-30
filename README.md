@@ -1,4 +1,4 @@
-# Integrative multiomic analysis of single-nucleotide variants identifies candidate genes for human craniofacial malformation
+# Integrative analysis of single-nucleotide variants, epigenomes and single-cell transcriptomes highlights candidate genes for human craniofacial malformation
 
 This repostiroy contains code for reproducing the results and figures of our study.
 
