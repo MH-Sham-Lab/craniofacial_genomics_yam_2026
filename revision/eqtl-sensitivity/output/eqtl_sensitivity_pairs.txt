@@ -1,0 +1,260 @@
+SNP	gene	n_tissues	retained	relevant	all_tissues
+rs10045126	VCAN	1	FALSE	""	Cells_EBV-transformed_lymphocytes
+rs10222952	STK32B	1	FALSE	""	Whole_Blood
+rs10222952	CYTL1	3	TRUE	Cells_Cultured_fibroblasts	Artery_Tibial, Cells_Cultured_fibroblasts, Whole_Blood
+rs10271385	DLD	8	TRUE	Cells_Cultured_fibroblasts, Skin_Sun_Exposed_Lower_leg	Adipose_Visceral_Omentum, Artery_Aorta, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Esophagus_Mucosa, Skin_Sun_Exposed_Lower_leg, Thyroid, Whole_Blood
+rs10271385	CBLL1	1	FALSE	""	Thyroid
+rs10271385	CBLL1-AS1	2	TRUE	Muscle_Skeletal	Muscle_Skeletal, Thyroid
+rs10271385	SLC26A3	1	FALSE	""	Thyroid
+rs1052067	BGLAP	3	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Artery_Coronary, Cells_Cultured_fibroblasts, Nerve_Tibial
+rs1052067	CCT3	1	FALSE	""	Testis
+rs1052067	GLMP	1	FALSE	""	Whole_Blood
+rs1052067	MEF2D	1	FALSE	""	Colon_Transverse
+rs1052067	PAQR6	1	FALSE	""	Whole_Blood
+rs1052067	PMF1	12	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Cells_EBV-transformed_lymphocytes, Colon_Transverse, Esophagus_Mucosa, Lung, Nerve_Tibial, Pancreas, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Thyroid, Whole_Blood
+rs1052067	RUSC1-AS1	1	FALSE	""	Minor_Salivary_Gland
+rs1052067	SEMA4A	20	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Aorta, Artery_Tibial, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Muscle_Skeletal, Nerve_Tibial, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Stomach, Thyroid, Whole_Blood
+rs1052067	SLC25A44	17	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Aorta, Artery_Tibial, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Colon_Transverse, Esophagus_Muscularis, Lung, Minor_Salivary_Gland, Nerve_Tibial, Pancreas, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Thyroid
+rs1052067	SMG5	4	FALSE	""	Adipose_Subcutaneous, Breast_Mammary_Tissue, Lung, Whole_Blood
+rs1052067	TMEM79	1	FALSE	""	Whole_Blood
+rs1052067	TSACC	1	FALSE	""	Brain_Putamen_basal_ganglia
+rs10905230	KIN	29	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Putamen_basal_ganglia, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Lung, Muscle_Skeletal, Nerve_Tibial, Pancreas, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Testis, Thyroid
+rs10905230	ATP5F1C	1	TRUE	Muscle_Skeletal	Muscle_Skeletal
+rs10905230	ITIH2	1	TRUE	Nerve_Tibial	Nerve_Tibial
+rs11079028	CNP	1	FALSE	""	Liver
+rs11218912	JHY	3	FALSE	""	Colon_Sigmoid, Testis, Thyroid
+rs11265601	SDHC	1	FALSE	""	Whole_Blood
+rs11265601	TSTD1	1	FALSE	""	Artery_Tibial
+rs1136224	FCER1G	16	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Cells_Cultured_fibroblasts, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Lung, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Testis, Thyroid, Whole_Blood
+rs1136224	ADAMTS4	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs1136224	B4GALT3	5	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Adipose_Subcutaneous, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Nerve_Tibial, Thyroid
+rs11585941	MPZ	5	FALSE	""	Brain_Amygdala, Brain_Caudate_basal_ganglia, Brain_Hippocampus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia
+rs11585941	CFAP126	2	FALSE	""	Colon_Sigmoid, Esophagus_Muscularis
+rs11585941	SDHC	2	FALSE	""	Brain_Cortex, Cells_EBV-transformed_lymphocytes
+rs11587213	FCER1G	12	TRUE	Nerve_Tibial, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Aorta, Artery_Tibial, Breast_Mammary_Tissue, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Lung, Nerve_Tibial, Skin_Sun_Exposed_Lower_leg, Thyroid, Whole_Blood
+rs11587213	ADAMTS4	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs11587213	B4GALT3	3	TRUE	Cells_Cultured_fibroblasts	Adipose_Subcutaneous, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts
+rs11587213	DEDD	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs11587213	F11R	2	TRUE	Nerve_Tibial	Artery_Tibial, Nerve_Tibial
+rs11587213	ITLN2	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs11587213	KLHDC9	4	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Visceral_Omentum, Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs11587213	NDUFS2	6	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Adipose_Subcutaneous, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Nerve_Tibial, Thyroid
+rs11587213	NIT1	8	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	Adipose_Subcutaneous, Breast_Mammary_Tissue, Colon_Transverse, Nerve_Tibial, Pancreas, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Spleen
+rs11587213	PFDN2	1	FALSE	""	Adipose_Visceral_Omentum
+rs11587213	PPOX	16	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Cerebellum, Brain_Frontal_Cortex_BA9, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Esophagus_Muscularis, Heart_Atrial_Appendage, Muscle_Skeletal, Nerve_Tibial, Thyroid
+rs11587213	TSTD1	2	TRUE	Nerve_Tibial	Nerve_Tibial, Thyroid
+rs11834113	SOCS2-AS1	1	FALSE	""	Adipose_Subcutaneous
+rs12130219	CRNN	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs12130219	FLG	38	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Bladder, Brain_Anterior_cingulate_cortex_BA24, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Liver, Lung, Muscle_Skeletal, Nerve_Tibial, Ovary, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Stomach, Testis, Thyroid, Uterus
+rs12130219	FLG2	3	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Cells_Cultured_fibroblasts, Nerve_Tibial, Pancreas
+rs12130219	HRNR	29	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Cortex, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Lung, Nerve_Tibial, Ovary, Pancreas, Pituitary, Prostate, Spleen, Stomach, Testis, Thyroid
+rs12386058	EZH1	1	FALSE	""	Whole_Blood
+rs12386058	MLX	2	FALSE	""	Esophagus_Mucosa, Whole_Blood
+rs12386058	RETREG3	1	FALSE	""	Whole_Blood
+rs12694578	CT75	1	FALSE	""	Brain_Cerebellum
+rs12705437	LAMB1	23	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Artery_Tibial, Breast_Mammary_Tissue, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Lung, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Testis, Thyroid
+rs12705437	DLD	2	TRUE	Nerve_Tibial	Breast_Mammary_Tissue, Nerve_Tibial
+rs12770829	ATP5F1C	5	TRUE	Muscle_Skeletal	Esophagus_Mucosa, Esophagus_Muscularis, Heart_Left_Ventricle, Muscle_Skeletal, Thyroid
+rs12770829	ITIH2	15	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Cells_EBV-transformed_lymphocytes, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Muscle_Skeletal, Nerve_Tibial, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Thyroid
+rs12770829	KIN	5	TRUE	Muscle_Skeletal	Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Esophagus_Mucosa, Muscle_Skeletal, Testis
+rs12770829	TAF3	4	TRUE	Muscle_Skeletal	Brain_Nucleus_accumbens_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Brain_Substantia_nigra, Muscle_Skeletal
+rs13342232	SLC16A11	1	TRUE	Muscle_Skeletal	Muscle_Skeletal
+rs13342232	RNASEK	2	FALSE	""	Adipose_Subcutaneous, Artery_Tibial
+rs1662336	MYL12B	5	TRUE	Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Cells_EBV-transformed_lymphocytes, Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Testis
+rs16832733	PCP4L1	3	FALSE	""	Colon_Sigmoid, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis
+rs16832733	ADAMTS4	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs16832733	B4GALT3	2	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Cells_Cultured_fibroblasts, Nerve_Tibial
+rs16832733	NDUFS2	2	FALSE	""	Brain_Caudate_basal_ganglia, Brain_Hippocampus
+rs16832733	TOMM40L	1	FALSE	""	Esophagus_Mucosa
+rs16837386	RHBG	1	FALSE	""	Testis
+rs17385169	ARHGEF2-AS2	6	FALSE	""	Artery_Tibial, Esophagus_Mucosa, Esophagus_Muscularis, Spleen, Thyroid, Whole_Blood
+rs17385169	RIT1	3	FALSE	""	Artery_Aorta, Artery_Tibial, Heart_Left_Ventricle
+rs17385169	UBQLN4	2	TRUE	Skin_Not_Sun_Exposed_Suprapubic	Brain_Nucleus_accumbens_basal_ganglia, Skin_Not_Sun_Exposed_Suprapubic
+rs17409275	DROSHA	15	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	Adipose_Visceral_Omentum, Artery_Aorta, Artery_Tibial, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Lung, Muscle_Skeletal, Nerve_Tibial, Pituitary
+rs17718432	ZNF181	2	FALSE	""	Testis, Thyroid
+rs17718432	SCGB2B2	1	FALSE	""	Lung
+rs17852402	ICAM5	4	TRUE	Cells_Cultured_fibroblasts	Adipose_Visceral_Omentum, Cells_Cultured_fibroblasts, Colon_Transverse, Esophagus_Mucosa
+rs17852402	ZGLP1	1	FALSE	""	Adipose_Visceral_Omentum
+rs1870761	JHY	3	FALSE	""	Colon_Sigmoid, Testis, Thyroid
+rs1879533	CELF3	2	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum
+rs1879533	HRNR	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs1879533	LINGO4	2	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs1879533	MRPL9	5	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Heart_Atrial_Appendage, Heart_Left_Ventricle, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs1879533	OAZ3	3	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Cells_EBV-transformed_lymphocytes
+rs1879533	RIIAD1	4	TRUE	Muscle_Skeletal	Brain_Amygdala, Heart_Atrial_Appendage, Heart_Left_Ventricle, Muscle_Skeletal
+rs1879533	SNX27	3	FALSE	""	Artery_Aorta, Artery_Tibial, Thyroid
+rs1879533	TDRKH	6	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	Brain_Cortex, Brain_Putamen_basal_ganglia, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Muscle_Skeletal, Prostate
+rs1879533	TDRKH-AS1	23	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adrenal_Gland, Artery_Aorta, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Breast_Mammary_Tissue, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Heart_Atrial_Appendage, Nerve_Tibial, Pancreas, Pituitary, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Testis, Thyroid
+rs1879533	TUFT1	3	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs2072208	CBLL1	1	FALSE	""	Thyroid
+rs2072208	DLD	9	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	Brain_Amygdala, Brain_Anterior_cingulate_cortex_BA24, Brain_Cerebellar_Hemisphere, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hypothalamus, Cells_Cultured_fibroblasts, Muscle_Skeletal, Testis
+rs2073900	LSR	11	TRUE	Muscle_Skeletal, Nerve_Tibial	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Artery_Coronary, Artery_Tibial, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Heart_Atrial_Appendage, Lung, Muscle_Skeletal, Nerve_Tibial
+rs2073900	FAM187B	1	FALSE	""	Testis
+rs2119788	HAND2-AS1	3	FALSE	""	Colon_Sigmoid, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis
+rs2248273	SMG5	13	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Brain_Spinal_cord_cervical_c-1, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Esophagus_Mucosa, Liver, Lung, Nerve_Tibial, Spleen, Thyroid, Whole_Blood
+rs2248273	BGLAP	2	FALSE	""	Brain_Frontal_Cortex_BA9, Colon_Sigmoid
+rs2248273	CCT3	2	FALSE	""	Brain_Cerebellar_Hemisphere, Testis
+rs2248273	GLMP	11	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	Adipose_Subcutaneous, Artery_Aorta, Brain_Frontal_Cortex_BA9, Cells_Cultured_fibroblasts, Colon_Sigmoid, Liver, Lung, Muscle_Skeletal, Nerve_Tibial, Thyroid, Whole_Blood
+rs2248273	PAQR6	7	FALSE	""	Adrenal_Gland, Colon_Sigmoid, Liver, Lung, Spleen, Thyroid, Whole_Blood
+rs2248273	PMF1	1	FALSE	""	Esophagus_Mucosa
+rs2248273	SEMA4A	7	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Esophagus_Mucosa, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Whole_Blood
+rs2248273	SLC25A44	3	FALSE	""	Adipose_Subcutaneous, Pancreas, Thyroid
+rs2248273	TMEM79	4	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Esophagus_Mucosa, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Whole_Blood
+rs2249956	LAMB1	16	TRUE	Muscle_Skeletal, Nerve_Tibial	Artery_Tibial, Breast_Mammary_Tissue, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Spleen, Stomach, Testis
+rs2290672	VCAN	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs2290672	VCAN-AS1	1	FALSE	""	Testis
+rs2481084	F11R	10	TRUE	Skin_Not_Sun_Exposed_Suprapubic	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Brain_Frontal_Cortex_BA9, Esophagus_Gastroesophageal_Junction, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Spleen, Testis, Whole_Blood
+rs2481084	ARHGAP30	2	TRUE	Nerve_Tibial	Nerve_Tibial, Testis
+rs2481084	ATP1A4	1	FALSE	""	Esophagus_Muscularis
+rs2481084	TSTD1	14	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Putamen_basal_ganglia, Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Sun_Exposed_Lower_leg, Spleen, Thyroid
+rs2481084	USF1	2	TRUE	Nerve_Tibial	Nerve_Tibial, Whole_Blood
+rs2503997	CCDC7	11	TRUE	Skin_Not_Sun_Exposed_Suprapubic	Adipose_Visceral_Omentum, Artery_Tibial, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Colon_Sigmoid, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Skin_Not_Sun_Exposed_Suprapubic, Thyroid, Whole_Blood
+rs2528650	DLD	1	FALSE	""	Brain_Frontal_Cortex_BA9
+rs2546027	ZNF792	36	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Brain_Amygdala, Brain_Anterior_cingulate_cortex_BA24, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Breast_Mammary_Tissue, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Testis, Thyroid, Vagina
+rs2546027	GRAMD1A	2	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	Cells_Cultured_fibroblasts, Muscle_Skeletal
+rs2546027	SCN1B	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs2777319	DAB2IP	1	FALSE	""	Thyroid
+rs281440	ICAM5	12	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Artery_Tibial, Cells_Cultured_fibroblasts, Heart_Atrial_Appendage, Heart_Left_Ventricle, Lung, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Thyroid
+rs2908004	FAM3C	6	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Brain_Cortex, Brain_Frontal_Cortex_BA9, Nerve_Tibial, Pituitary, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs2920	ASAP3	1	TRUE	Muscle_Skeletal	Muscle_Skeletal
+rs2920	TCEA3	3	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Skin_Sun_Exposed_Lower_leg	Cells_Cultured_fibroblasts, Muscle_Skeletal, Skin_Sun_Exposed_Lower_leg
+rs2920	ZNF436-AS1	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs2999551	S100A11	10	TRUE	Cells_Cultured_fibroblasts	Artery_Aorta, Artery_Tibial, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Lung, Testis, Thyroid, Whole_Blood
+rs2999551	FLG	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs2999551	S100A10	7	TRUE	Cells_Cultured_fibroblasts, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Skin_Sun_Exposed_Lower_leg, Spleen
+rs2999551	THEM4	1	FALSE	""	Whole_Blood
+rs34286592	ASPHD1	2	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum
+rs34286592	CDIPT	2	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum
+rs34286592	CDIPTOSP	26	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adrenal_Gland, Brain_Anterior_cingulate_cortex_BA24, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Esophagus_Mucosa, Esophagus_Muscularis, Lung, Nerve_Tibial, Pituitary, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Stomach, Testis, Uterus, Whole_Blood
+rs34286592	DOC2A	1	FALSE	""	Brain_Cerebellar_Hemisphere
+rs34286592	INO80E	12	TRUE	Nerve_Tibial	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Brain_Cerebellar_Hemisphere, Breast_Mammary_Tissue, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Nerve_Tibial, Testis, Thyroid
+rs34286592	KCTD13	1	FALSE	""	Brain_Cortex
+rs34286592	MAPK3	2	FALSE	""	Cells_EBV-transformed_lymphocytes, Whole_Blood
+rs34286592	MVP	10	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Adipose_Visceral_Omentum, Brain_Cerebellar_Hemisphere, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Heart_Left_Ventricle, Nerve_Tibial, Spleen, Thyroid, Uterus, Whole_Blood
+rs34286592	NPIPB12	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs34286592	PRRT2	2	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum
+rs34286592	YPEL3	6	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Thyroid
+rs34286592	ZNF764	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs34286592	ZNF785	1	TRUE	Muscle_Skeletal	Muscle_Skeletal
+rs367395	STOM	2	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic
+rs367395	GSN-AS1	1	FALSE	""	Lung
+rs367395	RAB14	1	FALSE	""	Esophagus_Mucosa
+rs3738593	MEX3A	2	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs3738593	LAMTOR2	1	FALSE	""	Testis
+rs3738593	SEMA4A	8	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Artery_Tibial, Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Pituitary, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs3738593	SLC25A44	1	FALSE	""	Lung
+rs3746243	ZNF792	1	FALSE	""	Thyroid
+rs3801936	DLD	11	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Visceral_Omentum, Artery_Aorta, Artery_Tibial, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Transverse, Esophagus_Mucosa, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Thyroid, Whole_Blood
+rs3801936	CBLL1	1	FALSE	""	Thyroid
+rs3801936	CBLL1-AS1	1	FALSE	""	Thyroid
+rs3801936	SLC26A3	1	FALSE	""	Thyroid
+rs3811414	TDRKH	10	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Heart_Left_Ventricle, Lung, Muscle_Skeletal, Prostate
+rs3811414	CELF3	1	FALSE	""	Brain_Cerebellar_Hemisphere
+rs3811414	HRNR	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs3811414	LINGO4	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs3811414	MRPL9	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs3811414	OAZ3	2	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum
+rs3811414	RIIAD1	4	TRUE	Muscle_Skeletal	Brain_Amygdala, Heart_Atrial_Appendage, Heart_Left_Ventricle, Muscle_Skeletal
+rs3811414	S100A10	1	FALSE	""	Brain_Frontal_Cortex_BA9
+rs3811414	SNX27	3	TRUE	Cells_Cultured_fibroblasts	Artery_Aorta, Artery_Tibial, Cells_Cultured_fibroblasts
+rs3811414	TDRKH-AS1	31	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Frontal_Cortex_BA9, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Breast_Mammary_Tissue, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Testis, Thyroid
+rs3811414	TUFT1	2	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg
+rs3820594	ARHGEF2	1	FALSE	""	Esophagus_Mucosa
+rs3820594	ASH1L	3	FALSE	""	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Breast_Mammary_Tissue
+rs3820594	DAP3	4	TRUE	Cells_Cultured_fibroblasts	Brain_Cerebellar_Hemisphere, Brain_Frontal_Cortex_BA9, Cells_Cultured_fibroblasts, Thyroid
+rs3820594	FDPS	3	FALSE	""	Adipose_Subcutaneous, Cells_EBV-transformed_lymphocytes, Thyroid
+rs3820594	HCN3	6	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Visceral_Omentum, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Testis, Thyroid
+rs3820594	MSTO1	2	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum
+rs3820594	MSTO2P	20	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Breast_Mammary_Tissue, Colon_Transverse, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Liver, Lung, Muscle_Skeletal, Nerve_Tibial, Pancreas, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Testis, Thyroid
+rs3820594	MUC1	3	FALSE	""	Artery_Tibial, Esophagus_Muscularis, Whole_Blood
+rs3820594	PKLR	1	TRUE	Nerve_Tibial	Nerve_Tibial
+rs3820594	RIT1	33	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Liver, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Thyroid, Whole_Blood
+rs384148	ZNF441	17	TRUE	Cells_Cultured_fibroblasts	Adipose_Subcutaneous, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Nucleus_accumbens_basal_ganglia, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Liver, Lung, Pituitary, Stomach, Thyroid
+rs384148	ZNF439	1	FALSE	""	Testis
+rs384148	ZNF440	3	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts, Pancreas, Thyroid
+rs384148	ZNF491	5	TRUE	Muscle_Skeletal, Skin_Sun_Exposed_Lower_leg	Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Muscle_Skeletal, Skin_Sun_Exposed_Lower_leg, Thyroid
+rs384148	ZNF69	1	FALSE	""	Testis
+rs41286118	LMO7-AS1	3	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	Artery_Tibial, Cells_Cultured_fibroblasts, Nerve_Tibial
+rs5851	ACP5	1	FALSE	""	Whole_Blood
+rs5851	ZNF441	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs5851	ZNF763	1	FALSE	""	Adipose_Visceral_Omentum
+rs5851	ZNF833P	2	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum
+rs62490272	NUB1	5	TRUE	Muscle_Skeletal, Nerve_Tibial	Cells_EBV-transformed_lymphocytes, Esophagus_Muscularis, Muscle_Skeletal, Nerve_Tibial, Thyroid
+rs646179	USP1	8	TRUE	Muscle_Skeletal, Nerve_Tibial	Adipose_Subcutaneous, Artery_Tibial, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Muscle_Skeletal, Nerve_Tibial, Testis, Thyroid
+rs646179	DOCK7	14	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Artery_Aorta, Artery_Tibial, Brain_Cerebellar_Hemisphere, Cells_Cultured_fibroblasts, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Lung, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Whole_Blood
+rs646179	KANK4	1	FALSE	""	Adipose_Subcutaneous
+rs6597996	DEAF1	13	TRUE	Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic	Adrenal_Gland, Artery_Aorta, Artery_Tibial, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Esophagus_Mucosa, Muscle_Skeletal, Pancreas, Skin_Not_Sun_Exposed_Suprapubic, Spleen, Testis, Thyroid, Whole_Blood
+rs6597996	CDHR5	2	FALSE	""	Brain_Cerebellar_Hemisphere, Cells_EBV-transformed_lymphocytes
+rs6597996	EPS8L2	10	FALSE	""	Artery_Aorta, Artery_Tibial, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Colon_Sigmoid, Esophagus_Muscularis, Liver, Testis
+rs6597996	HRAS	12	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Tibial, Breast_Mammary_Tissue, Esophagus_Gastroesophageal_Junction, Lung, Muscle_Skeletal, Nerve_Tibial, Pituitary, Skin_Not_Sun_Exposed_Suprapubic
+rs6597996	IRF7	1	FALSE	""	Thyroid
+rs6597996	LMNTD2-AS1	3	FALSE	""	Brain_Caudate_basal_ganglia, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia
+rs6597996	LRRC56	4	TRUE	Nerve_Tibial	Brain_Caudate_basal_ganglia, Nerve_Tibial, Thyroid, Whole_Blood
+rs6597996	PHRF1	2	TRUE	Skin_Sun_Exposed_Lower_leg	Esophagus_Mucosa, Skin_Sun_Exposed_Lower_leg
+rs6597996	RNH1	4	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	Brain_Cerebellar_Hemisphere, Cells_EBV-transformed_lymphocytes, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic
+rs6597996	SCT	6	TRUE	Nerve_Tibial	Brain_Cerebellar_Hemisphere, Brain_Hypothalamus, Brain_Spinal_cord_cervical_c-1, Esophagus_Gastroesophageal_Junction, Nerve_Tibial, Thyroid
+rs6597996	TMEM80	50	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Bladder, Brain_Amygdala, Brain_Anterior_cingulate_cortex_BA24, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Brain_Substantia_nigra, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Kidney_Cortex, Liver, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Ovary, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Small_Intestine_Terminal_Ileum, Spleen, Stomach, Testis, Thyroid, Uterus, Vagina, Whole_Blood
+rs6752442	GBX2	1	FALSE	""	Brain_Putamen_basal_ganglia
+rs6752442	ASB18	1	FALSE	""	Brain_Caudate_basal_ganglia
+rs6761234	SUMO1	1	FALSE	""	Whole_Blood
+rs6761234	KIAA2012	1	FALSE	""	Brain_Frontal_Cortex_BA9
+rs67708190	TMEM147	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs6943752	RHEB	10	TRUE	Skin_Not_Sun_Exposed_Suprapubic	Adipose_Subcutaneous, Artery_Aorta, Artery_Tibial, Brain_Nucleus_accumbens_basal_ganglia, Esophagus_Mucosa, Heart_Atrial_Appendage, Pancreas, Skin_Not_Sun_Exposed_Suprapubic, Testis, Whole_Blood
+rs6943752	WDR86	3	FALSE	""	Adipose_Subcutaneous, Brain_Nucleus_accumbens_basal_ganglia, Esophagus_Muscularis
+rs7067698	KIN	3	TRUE	Muscle_Skeletal, Nerve_Tibial	Muscle_Skeletal, Nerve_Tibial, Spleen
+rs7067698	ATP5F1C	1	FALSE	""	Colon_Transverse
+rs7067698	ITIH2	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs7248468	COQ8B	6	TRUE	Nerve_Tibial, Skin_Sun_Exposed_Lower_leg	Heart_Left_Ventricle, Minor_Salivary_Gland, Nerve_Tibial, Pancreas, Skin_Sun_Exposed_Lower_leg, Stomach
+rs7248468	CYP2B7P	2	FALSE	""	Colon_Transverse, Thyroid
+rs7248468	CYP2T1P	5	TRUE	Nerve_Tibial	Artery_Tibial, Colon_Transverse, Esophagus_Muscularis, Nerve_Tibial, Whole_Blood
+rs7248468	EGLN2	3	FALSE	""	Artery_Tibial, Thyroid, Whole_Blood
+rs7248468	ITPKC	26	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Nucleus_accumbens_basal_ganglia, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Liver, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Pancreas, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Small_Intestine_Terminal_Ileum, Thyroid, Vagina
+rs7248468	MIA	1	TRUE	Nerve_Tibial	Nerve_Tibial
+rs7248468	NUMBL	1	TRUE	Nerve_Tibial	Nerve_Tibial
+rs7257305	SCGB1B2P	7	TRUE	Muscle_Skeletal	Adipose_Visceral_Omentum, Brain_Anterior_cingulate_cortex_BA24, Colon_Transverse, Esophagus_Muscularis, Lung, Muscle_Skeletal, Thyroid
+rs7257305	SCGB2B2	12	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Cells_Cultured_fibroblasts, Heart_Atrial_Appendage, Lung, Muscle_Skeletal, Nerve_Tibial, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Stomach, Thyroid
+rs7257305	ZNF302	43	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Brain_Amygdala, Brain_Anterior_cingulate_cortex_BA24, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Liver, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Small_Intestine_Terminal_Ileum, Spleen, Stomach, Testis, Thyroid, Whole_Blood
+rs7342066	KIN	5	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Sun_Exposed_Lower_leg	Breast_Mammary_Tissue, Muscle_Skeletal, Nerve_Tibial, Skin_Sun_Exposed_Lower_leg, Thyroid
+rs7342066	ATP5F1C	3	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	Cells_Cultured_fibroblasts, Heart_Left_Ventricle, Muscle_Skeletal
+rs7342066	ITIH2	1	TRUE	Muscle_Skeletal	Muscle_Skeletal
+rs74647883	C17orf113	1	FALSE	""	Testis
+rs74647883	CNP	1	FALSE	""	Whole_Blood
+rs74647883	ZNF385C	14	TRUE	Muscle_Skeletal, Nerve_Tibial	Adipose_Subcutaneous, Artery_Tibial, Brain_Anterior_cingulate_cortex_BA24, Brain_Cerebellar_Hemisphere, Brain_Cortex, Brain_Frontal_Cortex_BA9, Colon_Sigmoid, Colon_Transverse, Esophagus_Mucosa, Muscle_Skeletal, Nerve_Tibial, Pancreas, Prostate, Thyroid
+rs749754	ADAMTS18	1	FALSE	""	Brain_Cerebellar_Hemisphere
+rs75095909	ICAM5	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs75095909	FDX2	3	TRUE	Muscle_Skeletal	Artery_Tibial, Brain_Nucleus_accumbens_basal_ganglia, Muscle_Skeletal
+rs75095909	ICAM3	1	FALSE	""	Testis
+rs75095909	KEAP1	1	FALSE	""	Colon_Sigmoid
+rs7624	ZNF181	45	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Brain_Amygdala, Brain_Anterior_cingulate_cortex_BA24, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Brain_Substantia_nigra, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Liver, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Ovary, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Thyroid, Vagina, Whole_Blood
+rs7624	SCGB1B2P	7	TRUE	Muscle_Skeletal, Nerve_Tibial	Adipose_Visceral_Omentum, Adrenal_Gland, Esophagus_Muscularis, Heart_Left_Ventricle, Muscle_Skeletal, Nerve_Tibial, Thyroid
+rs7624	SCGB2B2	14	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	Adipose_Subcutaneous, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Colon_Transverse, Esophagus_Mucosa, Heart_Atrial_Appendage, Lung, Muscle_Skeletal, Nerve_Tibial, Small_Intestine_Terminal_Ileum, Stomach, Testis, Thyroid
+rs7624	ZNF302	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs7661281	HAND2-AS1	1	FALSE	""	Heart_Left_Ventricle
+rs7907897	KIN	12	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	Brain_Anterior_cingulate_cortex_BA24, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Cells_Cultured_fibroblasts, Liver, Muscle_Skeletal, Nerve_Tibial
+rs7907897	ATP5F1C	9	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic	Adipose_Visceral_Omentum, Artery_Tibial, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Esophagus_Mucosa, Esophagus_Muscularis, Lung, Skin_Not_Sun_Exposed_Suprapubic, Thyroid
+rs7907897	ITIH2	26	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Tibial, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Breast_Mammary_Tissue, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Lung, Muscle_Skeletal, Nerve_Tibial, Ovary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Small_Intestine_Terminal_Ileum, Spleen, Stomach, Thyroid, Uterus, Whole_Blood
+rs7907897	TAF3	1	TRUE	Muscle_Skeletal	Muscle_Skeletal
+rs8480	OAZ3	2	FALSE	""	Pituitary, Thyroid
+rs8480	LINGO4	1	FALSE	""	Brain_Cerebellar_Hemisphere
+rs8480	MRPL9	6	TRUE	Muscle_Skeletal	Artery_Tibial, Brain_Cerebellum, Lung, Muscle_Skeletal, Pituitary, Thyroid
+rs8480	RORC	1	TRUE	Muscle_Skeletal	Muscle_Skeletal
+rs8480	SNX27	32	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Artery_Tibial, Brain_Anterior_cingulate_cortex_BA24, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Brain_Substantia_nigra, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Muscle_Skeletal, Nerve_Tibial, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Stomach, Thyroid
+rs8480	TDRKH	28	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Artery_Coronary, Artery_Tibial, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Liver, Lung, Nerve_Tibial, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Small_Intestine_Terminal_Ileum, Spleen, Stomach, Testis, Thyroid, Whole_Blood
+rs882803	MMACHC	10	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	Adipose_Subcutaneous, Brain_Amygdala, Brain_Caudate_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Brain_Substantia_nigra, Cells_Cultured_fibroblasts, Esophagus_Mucosa, Liver, Muscle_Skeletal, Testis
+rs882803	AKR1A1	3	TRUE	Muscle_Skeletal	Esophagus_Mucosa, Muscle_Skeletal, Thyroid
+rs882803	CCDC163	48	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Coronary, Artery_Tibial, Bladder, Brain_Amygdala, Brain_Anterior_cingulate_cortex_BA24, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Brain_Frontal_Cortex_BA9, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Putamen_basal_ganglia, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Kidney_Cortex, Liver, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Ovary, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Small_Intestine_Terminal_Ileum, Spleen, Stomach, Testis, Thyroid, Uterus, Vagina, Whole_Blood
+rs882803	MUTYH	2	FALSE	""	Artery_Coronary, Brain_Cortex
+rs882803	PRDX1	15	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Artery_Aorta, Artery_Tibial, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Esophagus_Gastroesophageal_Junction, Esophagus_Muscularis, Heart_Left_Ventricle, Nerve_Tibial, Pancreas, Skin_Not_Sun_Exposed_Suprapubic, Spleen, Thyroid, Whole_Blood
+rs882803	TESK2	6	TRUE	Nerve_Tibial	Cells_EBV-transformed_lymphocytes, Esophagus_Gastroesophageal_Junction, Lung, Nerve_Tibial, Pancreas, Whole_Blood
+rs892596	ZNF180	9	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	Brain_Cerebellar_Hemisphere, Brain_Frontal_Cortex_BA9, Brain_Nucleus_accumbens_basal_ganglia, Cells_Cultured_fibroblasts, Liver, Muscle_Skeletal, Spleen, Testis, Thyroid
+rs892596	ZNF234	1	FALSE	""	Testis
+rs9050	C2CD4D-AS1	1	TRUE	Skin_Sun_Exposed_Lower_leg	Skin_Sun_Exposed_Lower_leg
+rs9050	FLG	4	TRUE	Nerve_Tibial	Esophagus_Muscularis, Nerve_Tibial, Pancreas, Thyroid
+rs9050	FLG2	1	FALSE	""	Heart_Atrial_Appendage
+rs9050	HRNR	1	FALSE	""	Artery_Tibial
+rs9050	LINGO4	1	TRUE	Skin_Not_Sun_Exposed_Suprapubic	Skin_Not_Sun_Exposed_Suprapubic
+rs9050	RIIAD1	4	FALSE	""	Brain_Caudate_basal_ganglia, Brain_Putamen_basal_ganglia, Pituitary, Testis
+rs9050	THEM4	8	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	Adipose_Subcutaneous, Cells_Cultured_fibroblasts, Esophagus_Muscularis, Muscle_Skeletal, Nerve_Tibial, Pancreas, Stomach, Thyroid
+rs912784	LRRC63	1	FALSE	""	Testis
+rs9369458	MRPL14	26	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Cerebellum, Brain_Hippocampus, Brain_Hypothalamus, Brain_Nucleus_accumbens_basal_ganglia, Brain_Spinal_cord_cervical_c-1, Brain_Substantia_nigra, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Whole_Blood
+rs9369458	TMEM63B	8	FALSE	""	Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Frontal_Cortex_BA9, Brain_Nucleus_accumbens_basal_ganglia, Esophagus_Mucosa, Pituitary, Thyroid, Whole_Blood

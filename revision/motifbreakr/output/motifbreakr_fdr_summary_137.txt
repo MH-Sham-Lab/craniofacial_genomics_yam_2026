@@ -1,0 +1,26 @@
+
+SNPs in Table 1:              137 
+SNPs found in dbSNP:          137 
+SNP alleles tested:           200 
+Motifs:                       400 
+Total tests:                  80000 
+Reported (weak or strong):    338 tests, 90 SNPs 
+Strong:                       275 tests, 78 SNPs 
+Smallest strong |alleleDiff|: 0.7098476 
+Reported with FDR < 0.05 :     0 
+Strong with FDR < 0.05 :       0 
+
+    SNP_id REF ALT          providerName effect alleleDiff Refpvalue Altpvalue P_corrected   FDR
+ rs2546027   G   T  GLI3_HUMAN.H11MO.0.B strong      0.830  7.87e-05  7.63e-06    0.000336 0.726
+ rs3820594   C   A BACH2_HUMAN.H11MO.0.A strong     -1.296  6.22e-05  1.20e-03    0.002738 1.000
+ rs3820594   C   G BACH2_HUMAN.H11MO.0.A strong     -1.363  6.22e-05  1.35e-03    0.002738 1.000
+ rs3820594   C   T BACH2_HUMAN.H11MO.0.A strong     -1.381  6.22e-05  1.39e-03    0.002738 1.000
+  rs749754   G   A SRBP2_HUMAN.H11MO.0.B strong     -1.078  8.76e-05  7.70e-03    0.004555 1.000
+  rs749754   G   C SRBP2_HUMAN.H11MO.0.B strong     -1.010  8.76e-05  6.48e-03    0.004555 1.000
+ rs1662336   G   A PRDM1_HUMAN.H11MO.0.A strong     -0.729  8.56e-05  4.14e-04    0.004796 1.000
+ rs1662336   G   C PRDM1_HUMAN.H11MO.0.A strong     -0.747  8.56e-05  4.31e-04    0.004796 1.000
+ rs1662336   G   T PRDM1_HUMAN.H11MO.0.A strong     -0.802  8.56e-05  4.83e-04    0.004796 1.000
+
+Hits compared with the earlier saved result:
+old 
+ NA 

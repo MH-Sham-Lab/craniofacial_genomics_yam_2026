@@ -1,0 +1,179 @@
+gene	SNPs	found_in_gtex	retained	relevant_tissues	also_nearest_gene
+ADAMTS4	rs1136224, rs11587213, rs16832733	TRUE	TRUE	Cells_Cultured_fibroblasts	FALSE
+AKR1A1	rs882803	TRUE	TRUE	Muscle_Skeletal	FALSE
+ARHGAP30	rs2481084	TRUE	TRUE	Nerve_Tibial	FALSE
+ASAP3	rs2920	TRUE	TRUE	Muscle_Skeletal	FALSE
+ATP5F1C	rs10905230, rs12770829, rs7067698, rs7342066, rs7907897	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic	FALSE
+B4GALT3	rs1136224, rs11587213, rs16832733	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	FALSE
+BGLAP	rs1052067, rs2248273	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	TRUE
+C2CD4D-AS1	rs9050	TRUE	TRUE	Skin_Sun_Exposed_Lower_leg	FALSE
+CBLL1-AS1	rs10271385, rs3801936	TRUE	TRUE	Muscle_Skeletal	FALSE
+CCDC163	rs882803	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+CCDC7	rs2503997	TRUE	TRUE	Skin_Not_Sun_Exposed_Suprapubic	FALSE
+CDIPTOSP	rs34286592	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+COQ8B	rs7248468	TRUE	TRUE	Nerve_Tibial, Skin_Sun_Exposed_Lower_leg	FALSE
+CRNN	rs12130219	TRUE	TRUE	Skin_Sun_Exposed_Lower_leg	FALSE
+CYP2T1P	rs7248468	TRUE	TRUE	Nerve_Tibial	FALSE
+CYTL1	rs10222952	TRUE	TRUE	Cells_Cultured_fibroblasts	FALSE
+DAP3	rs3820594	TRUE	TRUE	Cells_Cultured_fibroblasts	FALSE
+DEAF1	rs6597996	TRUE	TRUE	Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic	TRUE
+DEDD	rs11587213	TRUE	TRUE	Cells_Cultured_fibroblasts	FALSE
+DLD	rs10271385, rs12705437, rs2072208, rs2528650, rs3801936	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+DOCK7	rs646179	TRUE	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+DROSHA	rs17409275	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	TRUE
+F11R	rs11587213, rs2481084	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	TRUE
+FAM3C	rs2908004	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+FCER1G	rs1136224, rs11587213	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+FDX2	rs75095909	TRUE	TRUE	Muscle_Skeletal	FALSE
+FLG	rs12130219, rs2999551, rs9050	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+FLG2	rs12130219, rs9050	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	FALSE
+GLMP	rs1052067, rs2248273	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	FALSE
+GRAMD1A	rs2546027	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	FALSE
+HCN3	rs3820594	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+HRAS	rs6597996	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	FALSE
+HRNR	rs12130219, rs1879533, rs3811414, rs9050	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Sun_Exposed_Lower_leg	FALSE
+ICAM5	rs17852402, rs281440, rs75095909	TRUE	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+INO80E	rs34286592	TRUE	TRUE	Nerve_Tibial	FALSE
+ITIH2	rs10905230, rs12770829, rs7067698, rs7342066, rs7907897	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+ITLN2	rs11587213	TRUE	TRUE	Skin_Sun_Exposed_Lower_leg	FALSE
+ITPKC	rs7248468	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+KIN	rs10905230, rs12770829, rs7067698, rs7342066, rs7907897	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+KLHDC9	rs11587213	TRUE	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+LAMB1	rs12705437, rs2249956	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+LINGO4	rs1879533, rs3811414, rs8480, rs9050	TRUE	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+LMO7-AS1	rs41286118	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	FALSE
+LRRC56	rs6597996	TRUE	TRUE	Nerve_Tibial	FALSE
+LSR	rs2073900	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial	TRUE
+MEX3A	rs3738593	TRUE	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+MIA	rs7248468	TRUE	TRUE	Nerve_Tibial	FALSE
+MMACHC	rs882803	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	TRUE
+MRPL14	rs9369458	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+MRPL9	rs1879533, rs3811414, rs8480	TRUE	TRUE	Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+MSTO2P	rs3820594	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+MVP	rs34286592	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	FALSE
+MYL12B	rs1662336	TRUE	TRUE	Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+NDUFS2	rs11587213, rs16832733	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	FALSE
+NIT1	rs11587213	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	FALSE
+NPIPB12	rs34286592	TRUE	TRUE	Skin_Sun_Exposed_Lower_leg	FALSE
+NUB1	rs62490272	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial	TRUE
+NUMBL	rs7248468	TRUE	TRUE	Nerve_Tibial	FALSE
+PHRF1	rs6597996	TRUE	TRUE	Skin_Sun_Exposed_Lower_leg	FALSE
+PKLR	rs3820594	TRUE	TRUE	Nerve_Tibial	FALSE
+PMF1	rs1052067, rs2248273	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+PPOX	rs11587213	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	FALSE
+PRDX1	rs882803	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	FALSE
+RHEB	rs6943752	TRUE	TRUE	Skin_Not_Sun_Exposed_Suprapubic	TRUE
+RIIAD1	rs1879533, rs3811414, rs9050	TRUE	TRUE	Muscle_Skeletal	FALSE
+RIT1	rs17385169, rs3820594	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+RNH1	rs6597996	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	FALSE
+RORC	rs8480	TRUE	TRUE	Muscle_Skeletal	FALSE
+S100A10	rs2999551, rs3811414	TRUE	TRUE	Cells_Cultured_fibroblasts, Skin_Sun_Exposed_Lower_leg	FALSE
+S100A11	rs2999551	TRUE	TRUE	Cells_Cultured_fibroblasts	TRUE
+SCGB1B2P	rs7257305, rs7624	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial	FALSE
+SCGB2B2	rs17718432, rs7257305, rs7624	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic	FALSE
+SCN1B	rs2546027	TRUE	TRUE	Cells_Cultured_fibroblasts	FALSE
+SCT	rs6597996	TRUE	TRUE	Nerve_Tibial	FALSE
+SEMA4A	rs1052067, rs2248273, rs3738593	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+SLC16A11	rs13342232	TRUE	TRUE	Muscle_Skeletal	TRUE
+SLC25A44	rs1052067, rs2248273, rs3738593	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+SMG5	rs1052067, rs2248273	TRUE	TRUE	Cells_Cultured_fibroblasts, Nerve_Tibial	TRUE
+SNX27	rs1879533, rs3811414, rs8480	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+STOM	rs367395	TRUE	TRUE	Cells_Cultured_fibroblasts, Skin_Not_Sun_Exposed_Suprapubic	TRUE
+TAF3	rs12770829, rs7907897	TRUE	TRUE	Muscle_Skeletal	FALSE
+TCEA3	rs2920	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Skin_Sun_Exposed_Lower_leg	FALSE
+TDRKH	rs1879533, rs3811414, rs8480	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+TDRKH-AS1	rs1879533, rs3811414	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+TESK2	rs882803	TRUE	TRUE	Nerve_Tibial	FALSE
+THEM4	rs2999551, rs9050	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial	FALSE
+TMEM147	rs67708190	TRUE	TRUE	Cells_Cultured_fibroblasts	TRUE
+TMEM79	rs1052067, rs2248273	TRUE	TRUE	Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+TMEM80	rs6597996	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+TSTD1	rs11265601, rs11587213, rs2481084	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Sun_Exposed_Lower_leg	FALSE
+TUFT1	rs1879533, rs3811414	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+UBQLN4	rs17385169	TRUE	TRUE	Skin_Not_Sun_Exposed_Suprapubic	FALSE
+USF1	rs2481084	TRUE	TRUE	Nerve_Tibial	FALSE
+USP1	rs646179	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial	TRUE
+VCAN	rs10045126, rs2290672	TRUE	TRUE	Cells_Cultured_fibroblasts	TRUE
+YPEL3	rs34286592	TRUE	TRUE	Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+ZNF180	rs892596	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal	TRUE
+ZNF181	rs17718432, rs7624	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+ZNF302	rs7257305, rs7624	TRUE	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	FALSE
+ZNF385C	rs74647883	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial	FALSE
+ZNF436-AS1	rs2920	TRUE	TRUE	Skin_Sun_Exposed_Lower_leg	FALSE
+ZNF440	rs384148	TRUE	TRUE	Cells_Cultured_fibroblasts	FALSE
+ZNF441	rs384148, rs5851	TRUE	TRUE	Cells_Cultured_fibroblasts	TRUE
+ZNF491	rs384148	TRUE	TRUE	Muscle_Skeletal, Skin_Sun_Exposed_Lower_leg	FALSE
+ZNF764	rs34286592	TRUE	TRUE	Skin_Sun_Exposed_Lower_leg	FALSE
+ZNF785	rs34286592	TRUE	TRUE	Muscle_Skeletal	FALSE
+ZNF792	rs2546027, rs3746243	TRUE	TRUE	Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	TRUE
+ACP5	rs5851	TRUE	FALSE	""	FALSE
+ADAMTS18	rs749754	TRUE	FALSE	""	TRUE
+ARHGEF2	rs3820594	TRUE	FALSE	""	FALSE
+ARHGEF2-AS2	rs17385169	TRUE	FALSE	""	FALSE
+ASB18	rs6752442	TRUE	FALSE	""	FALSE
+ASH1L	rs3820594	TRUE	FALSE	""	FALSE
+ASPHD1	rs34286592	TRUE	FALSE	""	FALSE
+ATP1A4	rs2481084	TRUE	FALSE	""	FALSE
+C17orf113	rs74647883	TRUE	FALSE	""	FALSE
+CBLL1	rs10271385, rs2072208, rs3801936	TRUE	FALSE	""	FALSE
+CCT3	rs1052067, rs2248273	TRUE	FALSE	""	FALSE
+CDHR5	rs6597996	TRUE	FALSE	""	FALSE
+CDIPT	rs34286592	TRUE	FALSE	""	FALSE
+CELF3	rs1879533, rs3811414	TRUE	FALSE	""	TRUE
+CFAP126	rs11585941	TRUE	FALSE	""	FALSE
+CNP	rs11079028, rs74647883	TRUE	FALSE	""	TRUE
+CT75	rs12694578	TRUE	FALSE	""	FALSE
+CYP2B7P	rs7248468	TRUE	FALSE	""	FALSE
+DAB2IP	rs2777319	TRUE	FALSE	""	TRUE
+DOC2A	rs34286592	TRUE	FALSE	""	FALSE
+EGLN2	rs7248468	TRUE	FALSE	""	FALSE
+EPS8L2	rs6597996	TRUE	FALSE	""	FALSE
+EZH1	rs12386058	TRUE	FALSE	""	FALSE
+FAM187B	rs2073900	TRUE	FALSE	""	FALSE
+FDPS	rs3820594	TRUE	FALSE	""	FALSE
+GBX2	rs6752442	TRUE	FALSE	""	TRUE
+GSN-AS1	rs367395	TRUE	FALSE	""	FALSE
+HAND2-AS1	rs2119788, rs7661281	TRUE	FALSE	""	FALSE
+ICAM3	rs75095909	TRUE	FALSE	""	FALSE
+IRF7	rs6597996	TRUE	FALSE	""	FALSE
+JHY	rs11218912, rs1870761	TRUE	FALSE	""	FALSE
+KANK4	rs646179	TRUE	FALSE	""	FALSE
+KCTD13	rs34286592	TRUE	FALSE	""	FALSE
+KEAP1	rs75095909	TRUE	FALSE	""	FALSE
+KIAA2012	rs6761234	TRUE	FALSE	""	FALSE
+LAMTOR2	rs3738593	TRUE	FALSE	""	FALSE
+LMNTD2-AS1	rs6597996	TRUE	FALSE	""	FALSE
+LRRC63	rs912784	TRUE	FALSE	""	TRUE
+MAPK3	rs34286592	TRUE	FALSE	""	FALSE
+MEF2D	rs1052067	TRUE	FALSE	""	FALSE
+MLX	rs12386058	TRUE	FALSE	""	FALSE
+MPZ	rs11585941	TRUE	FALSE	""	FALSE
+MSTO1	rs3820594	TRUE	FALSE	""	FALSE
+MUC1	rs3820594	TRUE	FALSE	""	FALSE
+MUTYH	rs882803	TRUE	FALSE	""	TRUE
+OAZ3	rs1879533, rs3811414, rs8480	TRUE	FALSE	""	TRUE
+PAQR6	rs1052067, rs2248273	TRUE	FALSE	""	FALSE
+PCP4L1	rs16832733	TRUE	FALSE	""	TRUE
+PFDN2	rs11587213	TRUE	FALSE	""	FALSE
+PRRT2	rs34286592	TRUE	FALSE	""	FALSE
+RAB14	rs367395	TRUE	FALSE	""	FALSE
+RETREG3	rs12386058	TRUE	FALSE	""	FALSE
+RHBG	rs16837386	TRUE	FALSE	""	FALSE
+RNASEK	rs13342232	TRUE	FALSE	""	FALSE
+RUSC1-AS1	rs1052067	TRUE	FALSE	""	FALSE
+SDHC	rs11265601, rs11585941	TRUE	FALSE	""	FALSE
+SLC26A3	rs10271385, rs3801936	TRUE	FALSE	""	FALSE
+SOCS2-AS1	rs11834113	TRUE	FALSE	""	FALSE
+STK32B	rs10222952	TRUE	FALSE	""	TRUE
+SUMO1	rs6761234	TRUE	FALSE	""	TRUE
+TMEM63B	rs9369458	TRUE	FALSE	""	TRUE
+TOMM40L	rs16832733	TRUE	FALSE	""	FALSE
+TSACC	rs1052067	TRUE	FALSE	""	FALSE
+VCAN-AS1	rs2290672	TRUE	FALSE	""	FALSE
+WDR86	rs6943752	TRUE	FALSE	""	FALSE
+ZGLP1	rs17852402	TRUE	FALSE	""	FALSE
+ZNF234	rs892596	TRUE	FALSE	""	FALSE
+ZNF439	rs384148	TRUE	FALSE	""	FALSE
+ZNF69	rs384148	TRUE	FALSE	""	FALSE
+ZNF763	rs5851	TRUE	FALSE	""	FALSE
+ZNF833P	rs5851	TRUE	FALSE	""	FALSE

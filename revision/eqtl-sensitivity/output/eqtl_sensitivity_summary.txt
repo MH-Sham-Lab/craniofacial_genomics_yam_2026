@@ -1,0 +1,4 @@
+measure	all_tissues	relevant_tissues	retained_pct
+Distal SNP-gene pairs	259	152	58.7
+Distal target genes	178	107	60.1
+All candidate genes (proximal + distal)	249	190	76.3

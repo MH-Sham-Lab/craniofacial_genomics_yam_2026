@@ -1,0 +1,5 @@
+SNP	gene	n_tissues	retained	relevant	all_tissues
+rs1662336	MYL12B	5	TRUE	Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Cells_EBV-transformed_lymphocytes, Muscle_Skeletal, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Testis
+rs749754	ADAMTS18	1	FALSE	""	Brain_Cerebellar_Hemisphere
+rs2546027	SCN1B	1	TRUE	Cells_Cultured_fibroblasts	Cells_Cultured_fibroblasts
+rs3820594	RIT1	33	TRUE	Cells_Cultured_fibroblasts, Muscle_Skeletal, Nerve_Tibial, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg	Adipose_Subcutaneous, Adipose_Visceral_Omentum, Adrenal_Gland, Artery_Aorta, Artery_Tibial, Brain_Caudate_basal_ganglia, Brain_Cerebellar_Hemisphere, Brain_Cerebellum, Brain_Cortex, Breast_Mammary_Tissue, Cells_Cultured_fibroblasts, Cells_EBV-transformed_lymphocytes, Colon_Sigmoid, Colon_Transverse, Esophagus_Gastroesophageal_Junction, Esophagus_Mucosa, Esophagus_Muscularis, Heart_Atrial_Appendage, Heart_Left_Ventricle, Liver, Lung, Minor_Salivary_Gland, Muscle_Skeletal, Nerve_Tibial, Pancreas, Pituitary, Prostate, Skin_Not_Sun_Exposed_Suprapubic, Skin_Sun_Exposed_Lower_leg, Spleen, Stomach, Thyroid, Whole_Blood
