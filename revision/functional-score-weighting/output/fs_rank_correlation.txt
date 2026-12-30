@@ -1,0 +1,5 @@
+comparison	spearman_rho
+score vs association, all eligible SNPs	0.531698907879264
+score vs number of layers overlapped, all eligible SNPs	0.800864813750333
+score vs association, within the top SNPs	-0.0351896167295598
+score vs association, median over all 1,023 combinations	0.483510360916331

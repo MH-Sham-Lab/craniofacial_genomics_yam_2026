@@ -1,0 +1,56 @@
+1: Sasaki Y, Bando H, Kanzawa M, Fukuhara N, Brinkmeier ML, Yamamoto M, Urai S,
+Motomura Y, Kobatake M, Ohmachi Y, Tsujimoto Y, Oi-Yo Y, Suzuki M, Yamamoto N,
+Fujita Y, Nishioka H, Yamada S, Fukuoka H, Iguchi G, Camper SA, Ogawa W.
+Molecular markers of Rathke's cleft cysts and their clinical correlates:
+insights from experimental and human analyses. J Neurosurg. 2026 Apr
+24;145(1):103-111. doi: 10.3171/2025.12.JNS251835. PMID: 42030560.
+
+2: Zhang C, Zheng Y, Qu Y, Huang R, Huang H, Li J, Qiu M, Li F. Transcriptional
+factor ISL1 regulates palate development by tuning the SHH cascade. FEBS J. 2025
+Feb;292(4):851-863. doi: 10.1111/febs.17369. Epub 2024 Dec 20. PMID: 39704783.
+
+3: Hamline MY, Corcoran CM, Wamstad JA, Miletich I, Feng J, Lohr JL, Hemberger
+M, Sharpe PT, Gearhart MD, Bardwell VJ. OFCD syndrome and extraembryonic defects
+are revealed by conditional mutation of the Polycomb-group repressive complex
+1.1 (PRC1.1) gene BCOR. Dev Biol. 2020 Dec 1;468(1-2):110-132. doi:
+10.1016/j.ydbio.2020.06.013. Epub 2020 Jul 18. PMID: 32692983; PMCID:
+PMC9583620.
+
+4: Brinkmeier ML, Bando H, Camarano AC, Fujio S, Yoshimoto K, de Souza FS,
+Camper SA. Rathke's cleft-like cysts arise from Isl1 deletion in murine
+pituitary progenitors. J Clin Invest. 2020 Aug 3;130(8):4501-4515. doi:
+10.1172/JCI136745. PMID: 32453714; PMCID: PMC7410063.
+
+5: Weaver CA, Miller SF, da Fontoura CS, Wehby GL, Amendt BA, Holton NE,
+Allareddy V, Southard TE, Moreno Uribe LM. Candidate gene analyses of
+3-dimensional dentoalveolar phenotypes in subjects with malocclusion. Am J
+Orthod Dentofacial Orthop. 2017 Mar;151(3):539-558. doi:
+10.1016/j.ajodo.2016.08.027. PMID: 28257739; PMCID: PMC5358674.
+
+6: Suzuki K, Matsumaru D, Matsushita S, Murashima A, Ludwig M, Reutter H, Yamada
+G. Epispadias and the associated embryopathies: genetic and developmental basis.
+Clin Genet. 2017 Feb;91(2):247-253. doi: 10.1111/cge.12871. Epub 2016 Oct 10.
+PMID: 27649475.
+
+7: Miller SF, Weinberg SM, Nidey NL, Defay DK, Marazita ML, Wehby GL, Moreno
+Uribe LM. Exploratory genotype-phenotype correlations of facial form and
+asymmetry in unaffected relatives of children with non-syndromic cleft lip
+and/or palate. J Anat. 2014 Jun;224(6):688-709. doi: 10.1111/joa.12182. Epub
+2014 Apr 16. PMID: 24738728; PMCID: PMC4025896.
+
+8: Wang W, Razy-Krajka F, Siu E, Ketcham A, Christiaen L. NK4 antagonizes
+Tbx1/10 to promote cardiac versus pharyngeal muscle fate in the ascidian second
+heart field. PLoS Biol. 2013 Dec;11(12):e1001725. doi:
+10.1371/journal.pbio.1001725. Epub 2013 Dec 3. PMID: 24311985; PMCID:
+PMC3849182.
+
+9: Liao J, Aggarwal VS, Nowotschin S, Bondarev A, Lipner S, Morrow BE.
+Identification of downstream genetic pathways of Tbx1 in the second heart field.
+Dev Biol. 2008 Apr 15;316(2):524-37. doi: 10.1016/j.ydbio.2008.01.037. Epub 2008
+Feb 13. PMID: 18328475; PMCID: PMC2494702.
+
+10: Tanaka H, Maeda R, Shoji W, Wada H, Masai I, Shiraki T, Kobayashi M,
+Nakayama R, Okamoto H. Novel mutations affecting axon guidance in zebrafish and
+a role for plexin signalling in the guidance of trigeminal and facial nerve
+axons. Development. 2007 Sep;134(18):3259-69. doi: 10.1242/dev.004267. Epub 2007
+Aug 15. PMID: 17699608.

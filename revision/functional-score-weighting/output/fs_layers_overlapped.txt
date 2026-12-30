@@ -1,0 +1,7 @@
+layers	all_SNPs	top_SNPs	association_top
+0	107733	0	80
+1	44843	0	52
+2	7281	11	5
+3	558	111	0
+4	20	15	0
+5	0	0	0

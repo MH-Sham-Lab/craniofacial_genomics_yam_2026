@@ -1,0 +1,2 @@
+n_outer	disc_gain_mean	hold_best_mean	hold_gwas_mean	hold_gain_mean	hold_gain_sd	frac_gain_positive
+20	0.0495151601474971	0.919648545693203	0.906912657061298	0.012735888631905	0.0357660377850253	0.7
