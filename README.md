@@ -1,20 +1,22 @@
 # Integrative analysis of single-nucleotide variants, epigenomes and single-cell transcriptomes highlights candidate genes for human craniofacial malformation
 
-This repostiroy contains code for reproducing the results and figures of our study.
+This repository contains code for reproducing the results and figures of our study.
 
 The preprint version of this work can be accessed through bioRxiv (DOI: [10.64898/2025.12.29.696805](https://doi.org/10.64898/2025.12.29.696805))
 
 ## Repository structure
 
-[Preprocessing](https://github.com/jacky-mh-yam/craniofacial_genomics_notebooks/tree/a1360574dac30b6053c19a2b043b4d1aa6c7b1f3/preprocessing) contains notebooks and configs for preprocessing SNP array, ChIP-Seq, and scRNA-seq data, as well as preparation of pipeline inputs.
+[Preprocessing](https://github.com/MH-Sham-Lab/craniofacial_genomics_yam_2026/tree/main/preprocessing) contains notebooks and configs for preprocessing SNP array, ChIP-Seq, and scRNA-seq data, as well as preparation of pipeline inputs.
 
-[Analyses](https://github.com/jacky-mh-yam/craniofacial_genomics_notebooks/tree/a1360574dac30b6053c19a2b043b4d1aa6c7b1f3/analyses) contains notebooks and configs for the main analyses. In particular:
+[Analyses](https://github.com/MH-Sham-Lab/craniofacial_genomics_yam_2026/tree/main/analyses) contains notebooks and configs for the main analyses. In particular:
 
-- [Integrative pipeline](https://github.com/jacky-mh-yam/craniofacial_genomics_notebooks/tree/a1360574dac30b6053c19a2b043b4d1aa6c7b1f3/analyses/main_pipeline) developed in this study. (Workflow: SNP selection with multiomic score → classifier model training → combinatorial evaluation with mean AUROC)
-- [Gene regulatory network analysis](https://github.com/jacky-mh-yam/craniofacial_genomics_notebooks/tree/a1360574dac30b6053c19a2b043b4d1aa6c7b1f3/analyses/gene_regulatory_network) on candidate disease gene using [pySCENIC](https://pyscenic.readthedocs.io/en/latest/).
-- [Motif analysis](https://github.com/jacky-mh-yam/craniofacial_genomics_notebooks/tree/a1360574dac30b6053c19a2b043b4d1aa6c7b1f3/analyses/motif) on prioritized single-nucleotide variants using [motifbreakR](https://bioconductor.org/packages/release/bioc/html/motifbreakR.html).
+- [Integrative pipeline](https://github.com/MH-Sham-Lab/craniofacial_genomics_yam_2026/tree/main/analyses/main_pipeline) developed in this study. (Workflow: SNP selection with multiomic score → classifier model training → combinatorial evaluation with mean AUROC)
+- [Gene regulatory network analysis](https://github.com/MH-Sham-Lab/craniofacial_genomics_yam_2026/tree/main/analyses/gene_regulatory_network) on candidate disease gene using [pySCENIC](https://pyscenic.readthedocs.io/en/latest/).
+- [Motif analysis](https://github.com/MH-Sham-Lab/craniofacial_genomics_yam_2026/tree/main/analyses/motif) on prioritized single-nucleotide variants using [motifbreakR](https://bioconductor.org/packages/release/bioc/html/motifbreakR.html).
 
-[Plotting](https://github.com/jacky-mh-yam/craniofacial_genomics_notebooks/tree/a1360574dac30b6053c19a2b043b4d1aa6c7b1f3/preprocessing) contains notebooks for reproducing the manuscript figures.
+[Plotting](https://github.com/MH-Sham-Lab/craniofacial_genomics_yam_2026/tree/main/plotting) contains notebooks for reproducing the manuscript figures.
+
+[Revision](https://github.com/MH-Sham-Lab/craniofacial_genomics_yam_2026/tree/main/revision) contains code and results of the additional analyses performed in response to the reviewers' comments.
 
 ## Datasets
 
